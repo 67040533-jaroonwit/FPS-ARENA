@@ -1,0 +1,6 @@
+{
+  "name": "Tactical Strike: FPS Arena",
+  "description": "เกม FPS มุมมองบุคคลที่หนึ่งแบบ 3 มิติ สร้างด้วย Three.js พร้อมระบบต่อสู้ ยิงปืน รีโหลด ศัตรู AI และบันทึกคะแนนสูงสุด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
